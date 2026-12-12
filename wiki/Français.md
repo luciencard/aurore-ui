@@ -2,7 +2,7 @@
 
 **Aurore UI** est un resource pack qui donne à Minecraft des **menus et des boutons bleu nuit**, avec des touches turquoise et violettes comme une aurore boréale.
 
-🎬 **Vidéo :** VIDEO_URL · 📥 **Téléchargement :** https://modrinth.com/resourcepack/aurore-ui
+🎬 **Vidéo :** https://youtu.be/VbeRQ6hbESo · 📥 **Téléchargement :** https://modrinth.com/resourcepack/aurore-ui
 
 ## Installation
 1. Télécharge `aurore-ui-<version>.zip` (ne le décompresse pas).

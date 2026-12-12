@@ -11,7 +11,7 @@
 - **Light:** only GUI textures, no effect on FPS
 
 📥 **Download:** [Modrinth](https://modrinth.com/resourcepack/aurore-ui)
-🎬 **Video:** [YouTube](VIDEO_URL)
+🎬 **Video:** [YouTube](https://youtu.be/VbeRQ6hbESo)
 📖 **Wiki:** [How to install it](https://github.com/luciencard/aurore-ui/wiki)
 🐞 **Bugs / ideas:** [Issues](https://github.com/luciencard/aurore-ui/issues)
 

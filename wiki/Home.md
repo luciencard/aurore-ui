@@ -4,7 +4,7 @@ Welcome! **Aurore UI** is a resource pack that gives Minecraft **night-blue menu
 
 ![Aurore UI](https://github.com/luciencard/aurore-ui/raw/main/docs/1-title-screen.png)
 
-🎬 **Video:** VIDEO_URL
+🎬 **Video:** https://youtu.be/VbeRQ6hbESo
 
 ## Pages
 - [[Installation]] – install the pack in a few clicks
