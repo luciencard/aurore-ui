@@ -1,0 +1,4 @@
+dist/
+pack/
+media/*.mp4
+__pycache__/
